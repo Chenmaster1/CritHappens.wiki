@@ -28,7 +28,6 @@ _Anmerkung: wenn du Iku[Thomas] bist, gilt dieser Guide nicht, weil du sowieso a
 
 ## Group
 Sausan > all
-
 **max 3kk per hour**:
 * node lvl 10
 * min lvl54
