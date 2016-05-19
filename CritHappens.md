@@ -61,3 +61,5 @@ auf "Text" Link im forum verweisen und sagen wir werden uns bei Ihm melden // Lu
 
 ## Unsere Guides:
 * [Gearing](https://github.com/Chenmaster1/CritHappens/wiki/Gearing)
+
+## Unsere Links
