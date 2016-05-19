@@ -70,7 +70,7 @@ auf "Text" Link im forum verweisen und sagen wir werden uns bei Ihm melden // Lu
 * [Ranger Guide](https://www.youtube.com/playlist?list=PLWPs81MmuHqURQK1gDBqKdJrue-K2WA7-)
 * [Tamer Guide](https://www.reddit.com/r/blackdesertonline/comments/4aup0g/tamer_guide_gearstatbuildpvppveplaystyletips/0)
 
-### Simulationen
+### Simulatoren
 * [Amity Simulator](http://bdotools.com/)
 * [BDO Failstack Optimizer](http://www.blackd.de/failstacks/)
 
