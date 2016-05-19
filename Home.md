@@ -63,18 +63,22 @@ auf "Text" Link im forum verweisen und sagen wir werden uns bei Ihm melden // Lu
 * [Gearing](https://github.com/Chenmaster1/CritHappens/wiki/Gearing)
 
 ## Unsere Links
+
 ### Klassen
 * [Skill Awakening](http://www.blackdesertfoundry.com/2016/03/13/skill-awakening/#7)
 * [Berserker Guide]( http://forum.blackdesertonline.com/index.php?/topic/35771-guide-berserker-road-to-60-mediah-update/)
 * [Ranger Guide](https://www.youtube.com/playlist?list=PLWPs81MmuHqURQK1gDBqKdJrue-K2WA7-)
 * [Tamer Guide](https://www.reddit.com/r/blackdesertonline/comments/4aup0g/tamer_guide_gearstatbuildpvppveplaystyletips/0)
+
 ### Simulationen
 * [Amity Simulator](http://bdotools.com/)
 * [BDO Failstack Optimizer](http://www.blackd.de/failstacks/)
+
 ### Berufe
 * [Alchemie Guide] (http://www.blackd.de/guides/alchemie-leveln/)
 * [Gathering Guide] (https://www.youtube.com/watch?v=E7DMsmCQhh4)
 * [Horse Taiming and Breeding](http://dulfy.net/2016/03/03/black-desert-online-horse-taming-and-breeding-guide/)
+
 ### Allgemein
 * [BDO Map](http://ph129.net/map/)
 * [Sonnenblumen](http://www.blackd.de/guides/reich-mit-sonnenblumen/)
