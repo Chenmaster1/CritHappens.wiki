@@ -60,8 +60,15 @@ auf "Text" Link im forum verweisen und sagen wir werden uns bei Ihm melden // Lu
 * **Sonntag:** AuR [Markus], Tutti_kaputti | Chrissi, Azzlack | Chris
 
 ## Unsere Guides:
+
+###Allgemein
 * [Gearing](https://github.com/Chenmaster1/CritHappens/wiki/Gearing)
 
+###Klassen
+* Derzeit keine Guides
+
+### Berufe
+* Derzeit keine Guides
 ## Unsere Links
 
 ### Klassen
