@@ -23,11 +23,11 @@ Ist für seine Gruppe verantwortlich, das jeder scrolls hat, pünktlich da ist u
 * TheUnbroken - Daniel
 
 ## Gruppe 3
-* [GL] Kinjo - Steve
-* Scamerinio - Rami
-* Noctar Xien - Stefan
-* Lackner - Emi
-* BreakYaNeck - Phill
+[GL] Kinjo - Steve
+Scamerinio - Rami
+Noctar Xien - Stefan
+sTauB - Basti
+BreakYaNeck - Phill
 
 ## Gruppe 4
 * [GL] Iku -Thomas
