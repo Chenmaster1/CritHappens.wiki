@@ -91,3 +91,5 @@ auf "Text" Link im forum verweisen und sagen wir werden uns bei Ihm melden // Lu
 * [BDO Map](http://ph129.net/map/)
 * [Sonnenblumen](http://www.blackd.de/guides/reich-mit-sonnenblumen/)
 * [Guildsystem in BDO](https://www.reddit.com/r/blackdesertonline/comments/2r2ltf/guild_system_breakdown_read/)
+* [20 Ways to make silver](https://www.youtube.com/watch?v=u0DRfRZWQNs&feature=youtu.be)
+* [Hidden Resources](https://www.youtube.com/watch?v=7rI_P_wgES0)
