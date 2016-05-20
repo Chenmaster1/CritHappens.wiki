@@ -77,7 +77,7 @@ auf "Text" Link im forum verweisen und sagen wir werden uns bei Ihm melden // Lu
 * [Berserker Guide]( http://forum.blackdesertonline.com/index.php?/topic/35771-guide-berserker-road-to-60-mediah-update/)
 * [Ranger Guide](https://www.youtube.com/playlist?list=PLWPs81MmuHqURQK1gDBqKdJrue-K2WA7-)
 * [Tamer Guide](https://www.reddit.com/r/blackdesertonline/comments/4aup0g/tamer_guide_gearstatbuildpvppveplaystyletips/0)
-
+* [Valkyrie PvP Duels](https://www.youtube.com/watch?v=Fg3dPSoDYog)
 ### Simulatoren
 * [Amity Simulator](http://bdotools.com/)
 * [BDO Failstack Optimizer](http://www.blackd.de/failstacks/)
