@@ -19,6 +19,7 @@ Allgemeine Aufgaben:
 * _Kinjo[Steve]_   - Gildenquests, Gildenbosse, Klassen/Gear-Betreuung, Quoten-Arbeitsloser :D
 * _Chenmaster[Kevin]_ -  Gildenregel-Nazi (der Checker), Sonnensticker / Sheets / Protokolle / => Bürofrau
 * _Iku[Thomas]_ - GvG-Management, BDO-News leecher, PvP Trainer / Anlaufstelle für Fragen
+* _Wird gesucht!_ - Du willst auch teil der Gildenleitung werden? Melde dich bei Karsten und wir werden schauen, wie wir dich einbringen können
 
 ## Rekrutierungs-text (Vorlage, kann nach belieben angepasst werden) 
 
