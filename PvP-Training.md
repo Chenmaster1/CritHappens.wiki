@@ -14,4 +14,4 @@ Dies ist unser Konzept für das PvP-Training. Wenn sich zu viele Leute abmelden,
 * Jede Woche werden Member random gemixed. Diese machen 1vs1 bzw 2vs2 oder 3vs3
 
 ##Ziel:
-*Sobald jeder seine klasse kann, PvP training von thomas
+* Sobald jeder seine klasse kann, PvP training von thomas
