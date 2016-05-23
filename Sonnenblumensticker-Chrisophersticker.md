@@ -11,6 +11,25 @@ Wer sich vorbildhaft verhält, für die Gilde einsteht, im PvP hervor sticht, Gi
 
 |Name|Sticker bekommen|Sticker ausgegeben|ausgegeben für|
 |---|---|---|---|
+|Karsten M.|0|0|-|
+|Kevin|0|0|-|
+|Steve|0|0|-|
+|Thomas|0|0|-|
+|Michel|0|0|-|
+|Valentin|0|0|-|
+|Seth|0|0|-|
+|Sebi|0|0|-|
+|Chris|0|0|-|
+|Jan|0|0|-|
+|Phill|0|0|-|
+|Stefan|0|0|-|
+|Roman|0|0|-|
+|Rami|0|0|-|
+|Daniel|0|0|-|
+|Markus|0|0|-|
+|Tarkan|0|0|-|
+|Basti|0|0|-|
+|Chrissi|0|0|-|
 |Karsten|0|0|-|
 
 ##Christophersticker:
@@ -22,3 +41,27 @@ Wer gegen eine Gildenregel verstößt, oft fehlt, kein gear progress hat oder po
 
 Sollte keine Besserung zu sehen sein und/oder viele Sticker in kurzer Zeit gesammelt werden -> Kick
 
+###Sticker
+
+|Name|Sticker bekommen|Sticker ausgeglichen|Strafe|
+|---|---|---|---|
+|Karsten M.|0|0|-|
+|Kevin|0|0|-|
+|Steve|0|0|-|
+|Thomas|0|0|-|
+|Michel|0|0|-|
+|Valentin|0|0|-|
+|Seth|0|0|-|
+|Sebi|0|0|-|
+|Chris|0|0|-|
+|Jan|0|0|-|
+|Phill|0|0|-|
+|Stefan|0|0|-|
+|Roman|0|0|-|
+|Rami|0|0|-|
+|Daniel|0|0|-|
+|Markus|0|0|-|
+|Tarkan|0|0|-|
+|Basti|0|0|-|
+|Chrissi|0|0|-|
+|Karsten|0|0|-|
