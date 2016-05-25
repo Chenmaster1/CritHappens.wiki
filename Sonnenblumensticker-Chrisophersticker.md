@@ -33,6 +33,8 @@ Wer sich vorbildhaft verhält, für die Gilde einsteht, im PvP hervor sticht, Gi
 |Karsten|0|0|-|
 
 ##Christophersticker:
+
+![Sticker](https://cdn.discordapp.com/attachments/168138747899019264/184680291623895041/Christopher_Sticker.png)
 Wer gegen eine Gildenregel verstößt, oft fehlt, kein gear progress hat oder postet, etc., bekommt jeweils einen Christophersticker. Christophersticker ziehen ein Strafe nach sich und verschwinden NICHT, außer ihr gleicht diese mit Sonnenblumensticker aus. Strafen können wie folgt aussehen (bei jedem "Meilenstein" gibt es eine Intervention. D.h. Karsten muss baden gehen):
 * 10 Christophersticker: 5 Calpheonquests innerhalb 7 Tage
 * 20 Christophersticker: 10 Calpheonquests innerhalb 7 Tage
