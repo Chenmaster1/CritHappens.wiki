@@ -11,14 +11,14 @@ Wer sich vorbildhaft verhält, für die Gilde einsteht, im PvP hervor sticht, Gi
 
 |Name|Sticker bekommen|Sticker ausgegeben|ausgegeben für|
 |---|---|---|---|
-|Karsten M.|0|0|-|
-|Kevin|0|0|-|
-|Steve|0|0|-|
-|Thomas|0|0|-|
-|Michel|0|0|-|
+|Karsten M.|-|-|-|
+|Kevin|-|-|-|
+|Steve|-|-|-|
+|Thomas|-|-|-|
+|Michel|1|0|-|
 |Valentin|0|0|-|
 |Seth|0|0|-|
-|Sebi|0|0|-|
+|Sebi|1|0|-|
 |Chris|0|0|-|
 |Jan|0|0|-|
 |Phill|0|0|-|
@@ -27,7 +27,7 @@ Wer sich vorbildhaft verhält, für die Gilde einsteht, im PvP hervor sticht, Gi
 |Rami|0|0|-|
 |Daniel|0|0|-|
 |Markus|0|0|-|
-|Tarkan|0|0|-|
+|Tarkan|1|0|-|
 |Basti|0|0|-|
 |Chrissi|0|0|-|
 |Karsten|0|0|-|
