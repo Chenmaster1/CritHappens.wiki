@@ -1,6 +1,6 @@
 #CritHappensBot
 
-Wir haben einen Bot, der eigens für Discord programmiert wird. Der Bot befindet sich gerade noch im Aufbau. Wert Ideen hat, was man noch hinzufügen könnte, die Idee einfach an Chenmaster schreiben.
+Zurzeit befindet sich unser Gildeneigener Bot in der Entwicklung. Dass heißt, dieser ist nicht dauerhaft Online. Solltet ihr Ideen haben, was der Bot so alles können soll, schreibt dies an Chenmaster.
 
 ##Befehle
 
