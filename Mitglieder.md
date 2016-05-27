@@ -19,7 +19,6 @@
 * **Phill**: BreakYaNeck (Tamer)
 
 ##Probezeit Member
-* **Stefan**: Noctar ()
 * **Roman**: Nuki (Sorceress)
 * **Rami**: Scamerinio (Berserker)
 * **Daniel**: TheUnbroken (Valkyrie)
