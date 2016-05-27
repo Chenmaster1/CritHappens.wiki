@@ -8,9 +8,6 @@ Der Bot wird über Befehle gesteuert.
 
 ###Allgemein
 
-* Wird ein Post im Channel **#feed_news** geändert, erkennt dies der Bot und postet die Änderung auch im Channel #feed_news
-* Wird ein Post in den Channels **#public_crithappens** und **#guild_info** geändert, erkennt dies der Bot und erstellt automatisch einen Post im Channel **#feed_news**
-
 ###Befehle für Member
 
 * **!help** - Listet alle möglichen Befehle auf
