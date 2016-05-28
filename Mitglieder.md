@@ -24,10 +24,10 @@
 * **Roman**: Nuki (Sorceress)
 * **Rami**: Scamerinio (Berserker)
 * **Daniel**: TheUnbroken (Valkyrie)
-* **Tarkan**: Incuria ()
+* **Tarkan**: Incuria (Ranger)
 * **Basti**: sTauB (Sorceress)
 * **Chrissi**:Tutti_Kaputti (Valkyrie)
-* **Karsten**: Raysiel()
+* **Karsten**: Raysiel(Maehwa)
 
 ##Nach Klasse
 
@@ -38,6 +38,7 @@
 * **Karsten**: Vow
 * **Valentin**: Lithiumcarbonat
 * **Jan**: TheRealVash
+* **Tarkan**: Incuria
 
 ###Sorceress
 * **Steve**: Kinjo
@@ -65,5 +66,6 @@
 
 ###Maehwa
 * **Markus**: AuR
+* **Karsten**: Raysiel
 
 ###Musa
