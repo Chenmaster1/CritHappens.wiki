@@ -25,7 +25,7 @@
 * **Rami**: Scamerinio (Berserker)
 * **Daniel**: TheUnbroken (Valkyrie)
 * **Tarkan**: Incuria ()
-* **Basti**:sTauB ()
+* **Basti**: sTauB (Sorceress)
 * **Chrissi**:Tutti_Kaputti (Valkyrie)
 * **Karsten**: Raysiel()
 
@@ -43,6 +43,7 @@
 * **Steve**: Kinjo
 * **Michel**: Shiroyui
 * **Roman**: Nuki
+* **Basti**: sTauB
 
 ###Berserker
 * **Rami**: Scamerinio
