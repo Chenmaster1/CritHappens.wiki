@@ -1,15 +1,17 @@
 #Liste aller Mitglieder
 
-##Gildenleiter
+##Nach Rang
+
+###Gildenleiter
 * **Karsten**: Vow (Ranger)
 
-##Offizier
+###Offizier
 * **Kevin**: Chenmaster (Valkyrie)
 * **Steve**: Kinjo (Sorceress)
 * **Thomas**: Iku (Witch)
 * **Chris**: FluxZ (Warrior)
 
-##Member
+###Member
 * **Michel**: Shiroyui (Sorceress)
 * **Valentin**: Lithiumcarbonat (Ranger)
 * **Seth**: Sutekh (Wizard)
@@ -18,7 +20,7 @@
 * **Markus**: AuR ()
 * **Phill**: BreakYaNeck (Tamer)
 
-##Probezeit Member
+###Probezeit Member
 * **Roman**: Nuki (Sorceress)
 * **Rami**: Scamerinio (Berserker)
 * **Daniel**: TheUnbroken (Valkyrie)
@@ -26,3 +28,40 @@
 * **Basti**:sTauB ()
 * **Chrissi**:Tutti_Kaputti (Valkyrie)
 * **Karsten**: Raysiel()
+
+##Nach Klasse
+
+###Warrior
+* **Chris**: FluxZ
+
+###Ranger
+* **Karsten**: Vow
+* **Valentin**: Lithiumcarbonat
+* **Jan**: TheRealVash
+
+###Sorceress
+* **Steve**: Kinjo
+* **Michel**: Shiroyui
+* **Roman**: Nuki
+
+###Berserker
+* **Rami**: Scamerinio
+
+###Valkyrie
+* **Kevin**: Chenmaster
+* **Daniel**: TheUnbroken
+* **Chrissi**:Tutti_Kaputti
+
+###Wizard
+* **Seth**: Sutekh
+
+###Witch
+* **Thomas**: Iku
+
+###Tamer
+* **Phill**: BreakYaNeck
+* **Sebi**: Xantari
+
+###Maehwa
+
+###Musa
