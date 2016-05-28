@@ -17,7 +17,7 @@
 * **Seth**: Sutekh (Wizard)
 * **Sebi**: Xantari (Tamer)
 * **Jan**: TheRealVash (Ranger)
-* **Markus**: AuR ()
+* **Markus**: AuR (Maehwa)
 * **Phill**: BreakYaNeck (Tamer)
 
 ###Probezeit Member
@@ -63,5 +63,6 @@
 * **Sebi**: Xantari
 
 ###Maehwa
+* **Markus**: AuR
 
 ###Musa
