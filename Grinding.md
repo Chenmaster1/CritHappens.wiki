@@ -2,8 +2,11 @@
 ## Allgemein
 * Node - min. lvl 4
 * Luck +5
+* Pirates für Silber
+* Sausans für xp
 
 ## Spots
+* **Oger**: Ogre Ring
 * **Helmchen**: Scarla Necklace
 * **Manes**: Schultz
 * **Elric**: Outlaw
@@ -25,13 +28,3 @@ _Anmerkung: wenn du Iku[Thomas] bist, gilt dieser Guide nicht, weil du sowieso a
 
 **over 280**
 *Melee(290)/Ranged: Soldier Grave(Elites) => Node min. lvl 7
-
-## Group
-Sausan > all
-**max 3kk per hour**:
-* node lvl 10
-* min lvl54
-* bufffood,
-* 3/4 aeo
-* 1 full dp 
-* +/- 1 hybrid (val/bersi/blade)
