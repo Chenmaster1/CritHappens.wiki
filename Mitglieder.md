@@ -3,15 +3,16 @@
 ##Nach Rang
 
 ###Gildenleiter
-* **Karsten**: Vow (Ranger)
+* **Thomas**: Iku (Witch)
 
 ###Offizier
 * **Kevin**: Chenmaster (Valkyrie)
 * **Steve**: Kinjo (Sorceress)
-* **Thomas**: Iku (Witch)
-* **Chris**: FluxZ (Warrior)
+* **Basti**: sTauB (Sorceress)
 
 ###Member
+* **Chris**: FluxZ (Warrior)
+* **Karsten**: Vow (Ranger)
 * **Michel**: Shiroyui (Sorceress)
 * **Valentin**: Lithiumcarbonat (Ranger)
 * **Seth**: Sutekh (Wizard)
@@ -25,7 +26,6 @@
 * **Rami**: Scamerinio (Berserker)
 * **Daniel**: TheUnbroken (Valkyrie)
 * **Tarkan**: Incuria (Ranger)
-* **Basti**: sTauB (Sorceress)
 * **Chrissi**:Tutti_Kaputti (Valkyrie)
 * **Karsten**: Raysiel(Maehwa)
 
