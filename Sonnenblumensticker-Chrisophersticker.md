@@ -16,7 +16,7 @@ Wer sich vorbildhaft verhält, für die Gilde einsteht, im PvP hervor sticht, Gi
 |Steve|-|-|-|
 |Thomas|-|-|-|
 |Michel|1|0|-|
-|Valentin|2|0|-|
+|Valentin|3|0|-|
 |Seth|0|0|-|
 |Sebi|1|0|-|
 |Chris|0|0|-|
