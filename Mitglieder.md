@@ -24,7 +24,6 @@
 * **Rami**: Scamerinio (Berserker)
 * **Daniel**: TheUnbroken (Valkyrie)
 * **Tarkan**: Incuria (Ranger)
-* **Chrissi**:Tutti_Kaputti (Valkyrie)
 * **Karsten**: Raysiel(Maehwa)
 * **Marco**: Boerzsei()
 * **Kai**: MsKanae()
