@@ -13,10 +13,8 @@
 ###Member
 * **Chris**: FluxZ (Warrior)
 * **Karsten**: Vow (Ranger)
-* **Michel**: Shiroyui (Sorceress)
 * **Valentin**: Lithiumcarbonat (Ranger)
 * **Seth**: Sutekh (Wizard)
-* **Sebi**: Xantari (Tamer)
 * **Jan**: TheRealVash (Ranger)
 * **Markus**: AuR (Maehwa)
 * **Phill**: BreakYaNeck (Tamer)
