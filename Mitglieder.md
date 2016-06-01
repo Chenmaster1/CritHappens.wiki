@@ -28,6 +28,17 @@
 * **Tarkan**: Incuria (Ranger)
 * **Chrissi**:Tutti_Kaputti (Valkyrie)
 * **Karsten**: Raysiel(Maehwa)
+* **Marco**: Boerzsei()
+* **Kai**: MsKanae()
+* **Horst**: XxYinxxX()
+* ****: 3threloaded()
+* **Benni**: Elemente()
+* **Manu**: Cheekz()
+* ****: Hammerschlag()
+* **Peet**: Missery()
+* **Fabi**: Yashuitzi()
+* **Felix**: BettyLee()
+* **DirtyDustman**: Paddy()
 
 ##Nach Klasse
 
